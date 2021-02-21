@@ -1,4 +1,5 @@
 Issues
 * Dragging / Click and Dragging
-* Tab view
-* 
+* Docking System
+* Scripting
+* Animation in tool
